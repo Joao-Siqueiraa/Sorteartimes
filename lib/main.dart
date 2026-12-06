@@ -130,7 +130,7 @@ class _HomeScreenState extends State<HomeScreen> {
     List<List<Player>> teams = [];
 
     // --- LÓGICA OCULTA POR BAIXO DOS PANOS ---
-    const secretSquad = {'siqueira', 'enzo', 'fagundes', 'tajima', 'vitinho'};
+    const secretSquad = {'roneyssi'};
     final presentNames = remaining.map((p) => _normalize(p.name)).toSet();
 
     List<Player>? lockedTeam;
